@@ -344,7 +344,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Axle-lang/Axle</span>
-                                        <span>starred 8 days ago</span>
+                                        <span>starred 9 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Axle is a native language built for simplicity and speed. No garbage collector, no lifetime annotations, no runtime. A rich typed HIR and our own optimization passes prove what is safe before LLVM sees the code: memory placement, bounds-check elision, loop vectorization. LLVM backend.</div>
